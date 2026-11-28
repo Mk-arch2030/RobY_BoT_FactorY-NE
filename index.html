@@ -83,16 +83,21 @@ nav,.tabbar{background:#04140f}
 .tb-row i{font-style:normal;font-weight:700}
 .tb-name{font-weight:700}
 </style><style>
-/* RTL pass (2026-11-28): Arabic and mixed lines start from the right; only designed blocks stay centered or LTR. Explicit CSS direction because the dir-attribute mapping glitched when panes toggle display. */
-html,body{direction:rtl}
-.js-tabs .pane,.js-tabs .gcat{direction:rtl}
-.p p,.p small,.p .st,.note{direction:rtl;unicode-bidi:isolate;text-align:start}
-.flip-desc{direction:rtl;unicode-bidi:isolate;text-align:start}
-.flip-stage,.flip-cap{direction:rtl;unicode-bidi:isolate}
-.tb-row b:not([dir=ltr]),.tb-role:not([dir=ltr]),.tb-tag:not([dir=ltr]){direction:rtl;unicode-bidi:isolate;text-align:start}
-.fs li span{direction:rtl;text-align:right}
-.sealtx h3,.sealtx p,.sealtx small{direction:rtl;text-align:start}
-.gg figcaption{direction:rtl;text-align:start}
+/* Direction follows the language of the page (2026-11-28). Arabic page = RTL. When the visitor's browser translates the page (Chrome built-in translate, Google Translate widget or the translate.goog proxy) into English or any other LTR language, the same page flows LTR: text starts left, nav and cards flow left to right. Set by the script at the end of the body. */
+html[dir=rtl],html[dir=rtl] body{direction:rtl}
+html[dir=rtl] .js-tabs .pane,html[dir=rtl] .js-tabs .gcat{direction:rtl}
+html[dir=rtl] .p p,html[dir=rtl] .p small,html[dir=rtl] .p .st,html[dir=rtl] .note,html[dir=rtl] .flip-desc,html[dir=rtl] .flip-stage,html[dir=rtl] .flip-cap,html[dir=rtl] .gg figcaption,html[dir=rtl] .sealtx h3,html[dir=rtl] .sealtx p,html[dir=rtl] .sealtx small{direction:rtl;unicode-bidi:isolate;text-align:start}
+html[dir=rtl] .tb-row b:not([dir=ltr]),html[dir=rtl] .tb-role:not([dir=ltr]),html[dir=rtl] .tb-tag:not([dir=ltr]){direction:rtl;unicode-bidi:isolate;text-align:start}
+html[dir=rtl] .fs li span{direction:rtl;text-align:right}
+html[dir=ltr],html[dir=ltr] body{direction:ltr}
+html[dir=ltr] .js-tabs .pane,html[dir=ltr] .js-tabs .gcat{direction:ltr}
+html[dir=ltr] .p p,html[dir=ltr] .p small,html[dir=ltr] .p .st,html[dir=ltr] .note,html[dir=ltr] .flip-desc,html[dir=ltr] .flip-stage,html[dir=ltr] .flip-cap,html[dir=ltr] .gg figcaption,html[dir=ltr] .sealtx h3,html[dir=ltr] .sealtx p,html[dir=ltr] .sealtx small{direction:ltr;unicode-bidi:isolate;text-align:start}
+html[dir=ltr] .tb-row b,html[dir=ltr] .tb-role,html[dir=ltr] .tb-tag{direction:ltr;unicode-bidi:isolate}
+html[dir=ltr] .p h3,html[dir=ltr] .p code,html[dir=ltr] .tl b{text-align:left}
+html[dir=ltr] .fs li span{direction:ltr;text-align:left}
+html[dir=ltr] .tl{border-right:0;border-left:2px solid var(--line);padding-right:0;padding-left:16px}
+html[dir=ltr] .tl li:before{right:auto;left:-23px}
+html[dir=ltr] #numbers{direction:ltr!important}
 </style>
 </head><body>
 <nav><div class="w"><div class="logo">☥ ROBY_BOT_FACTORY</div><div class="on">● SYSTEM ONLINE</div></div></nav><div id="tabbar" class="tabbar" hidden><div class="w"><div class="tabs" role="tablist" aria-label="أقسام الموقع"><button type="button" role="tab" data-tab="home">الرئيسية</button><button type="button" role="tab" data-tab="products">مشاريع</button><button type="button" role="tab" data-tab="factory-products">منتجات المصنع</button><button type="button" role="tab" data-tab="journey">رحلتنا وحالة المصنع</button><button type="button" role="tab" data-tab="team">الفريق</button><button type="button" role="tab" data-tab="gallery">معرض الأصناف</button><button type="button" role="tab" data-tab="vault">خزينة القلم</button><button type="button" role="tab" data-tab="numbers">؟ أرقام</button></div></div></div>
@@ -231,4 +236,50 @@ function draw(){x.fillStyle='rgba(0,0,0,.07)';x.fillRect(0,0,cw,ch);x.font=fs+'p
 function warm(){for(var k=0;k<220;k++)draw()}
 function step(t){raf=0;if(!on)return;raf=requestAnimationFrame(step);if(t-last<70)return;last=t;draw()}
 function upd(){on=vis&&!document.hidden&&!rm.matches;if(on&&!raf)raf=requestAnimationFrame(step)}
-size();new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){var r=c.getBoundingClientRect();if(Math.round(r.width)!==Math.round(cw)||Math.round(r.height)!==Math.round(ch))size()}upd()}).observe(c);document.addEventListener('visibilitychange',upd);rm.addEventListener&&rm.addEventListener('change',upd);addEventListener('resize',size)})();</script></body></html>
+size();new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){var r=c.getBoundingClientRect();if(Math.round(r.width)!==Math.round(cw)||Math.round(r.height)!==Math.round(ch))size()}upd()}).observe(c);document.addEventListener('visibilitychange',upd);rm.addEventListener&&rm.addEventListener('change',upd);addEventListener('resize',size)})();</script><script>
+/* Direction follows the language of the page (2026-11-28).
+   The Arabic page stays RTL. If the page is translated into English or any other LTR
+   language by the browser, the same page switches to LTR (text starts left, nav and
+   cards flow left to right), and it switches back when the visitor shows the original. */
+(function(){
+  var root=document.documentElement;
+  var AR=/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/g;
+  var LT=/[A-Za-z\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF]/g;
+  function count(){
+    if(!document.body)return null;
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),a=0,l=0,seen=0,n,m;
+    while((n=w.nextNode())&&seen<30000){var s=n.nodeValue;if(!s)continue;seen+=s.length;
+      m=s.match(AR);if(m)a+=m.length;m=s.match(LT);if(m)l+=m.length;}
+    return {a:a,l:l};
+  }
+  function decide(){
+    var c=root.className||'';
+    if(/(^|\s)translated-ltr(\s|$)/.test(c))return 'ltr';
+    if(/(^|\s)translated-rtl(\s|$)/.test(c))return 'rtl';
+    var lg=(root.getAttribute('lang')||'').toLowerCase();
+    if(lg&&lg.slice(0,2)!=='ar')return 'ltr';
+    var s=count();if(!s)return null;
+    var t=s.a+s.l;if(t<80)return null;
+    if(s.a<=25||s.a/t<0.04)return 'ltr';
+    if(s.a/t>0.12)return 'rtl';
+    return null;
+  }
+  var cur=null,timer=0;
+  function apply(){
+    var d=decide();
+    if(!d||d===cur)return;
+    cur=d;
+    root.setAttribute('dir',d);
+  }
+  function soon(){clearTimeout(timer);timer=setTimeout(apply,180);}
+  function boot(){
+    apply();
+    try{new MutationObserver(soon).observe(document.body,{subtree:true,childList:true,characterData:true});}catch(e){}
+    try{new MutationObserver(soon).observe(root,{attributes:true,attributeFilter:['class','lang']});}catch(e){}
+    setInterval(function(){if(!document.hidden)apply();},2000);
+    document.addEventListener('visibilitychange',soon);
+    addEventListener('load',function(){apply();setTimeout(apply,700);setTimeout(apply,2600);});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+</script></body></html>
