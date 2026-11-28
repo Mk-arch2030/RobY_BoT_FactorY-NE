@@ -62,7 +62,27 @@ footer{padding:22px 0 40px;text-align:center;color:var(--mut);font-size:13px}foo
 .team-flip{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.tc .flip-inner{height:auto;aspect-ratio:2/3}.tface{padding:8px;justify-content:center}.tface img{height:calc(100% - 22px);object-fit:contain;background:#000}.tback{justify-content:center;align-items:center;text-align:center;gap:14px}.tback .flip-title{font-size:1.3rem}.tback .flip-hint{margin-top:0}@media(max-width:620px){.tc .flip-inner{height:auto}}
 @media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
 .tb{padding:0;background:#050505;border:1px solid #000;border-top:1px solid #000;container-type:inline-size;--ac:#e0b44c;color:var(--ac)}.tb-frame{position:absolute;inset:3.5cqw;border:1px solid var(--ac);border-radius:3cqw;box-shadow:inset 0 0 0 1.2cqw #050505,inset 0 0 0 1.6cqw var(--ac);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2cqw;padding:12cqw 9cqw 8cqw;text-align:center}.tg{position:absolute;width:15cqw;height:15cqw;color:var(--ac);opacity:.9}.tg.a{top:2cqw;left:2cqw}.tg.b{top:2cqw;right:2cqw;transform:rotate(15deg)}.tg.c{bottom:2cqw;left:2cqw;transform:rotate(15deg)}.tg.d{bottom:2cqw;right:2cqw}.tb-em{width:21cqw;height:21cqw;color:var(--ac);flex:none}.tb-name{font:700 7cqw/1.25 Georgia,"Times New Roman",serif;color:#f5ecd0;letter-spacing:.3px;overflow-wrap:anywhere}.tb-role{font-size:4.4cqw;line-height:1.5;color:var(--ac)}.tb-sep{width:60%;height:1px;background:linear-gradient(90deg,transparent,var(--ac),transparent);flex:none}.tb-row{display:flex;flex-direction:column;gap:.3cqw;width:100%}.tb-row i{font:normal 600 3cqw/1.2 monospace;letter-spacing:.35em;color:var(--ac);opacity:.85;direction:ltr}.tb-row b{font-weight:500;font-size:4cqw;line-height:1.4;color:#efe7cf;overflow-wrap:anywhere}.tb .flip-hint{position:absolute;bottom:5cqw;left:0;right:0;margin:0;font-size:3cqw;color:#8a8470}
-.tb-f .tb-frame{gap:1.4cqw;padding:10cqw 7cqw 9cqw}.tb-f .tb-name{font-size:5.2cqw}.tb-f .tb-role{font-size:3.2cqw;line-height:1.4}.tb-f .tb-sm{font-size:2.7cqw;opacity:.85}.tb-f .tb-em{width:15cqw;height:15cqw}.tb-f .tb-row i{font-size:2.5cqw}.tb-f .tb-row b{font-size:3.3cqw;line-height:1.25}.tb-tag{font:italic 3.2cqw Georgia,serif;color:#f5ecd0;margin-top:.8cqw}</style></head><body>
+.tb-f .tb-frame{gap:1.4cqw;padding:10cqw 7cqw 9cqw}.tb-f .tb-name{font-size:5.2cqw}.tb-f .tb-role{font-size:3.2cqw;line-height:1.4}.tb-f .tb-sm{font-size:2.7cqw;opacity:.85}.tb-f .tb-em{width:15cqw;height:15cqw}.tb-f .tb-row i{font-size:2.5cqw}.tb-f .tb-row b{font-size:3.3cqw;line-height:1.25}.tb-tag{font:italic 3.2cqw Georgia,serif;color:#f5ecd0;margin-top:.8cqw}</style><style>/* PROPOSAL FINAL (A): Amiri body + Reem Kufi headings */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap');
+body{font-family:"Amiri","Noto Kufi Arabic",serif;line-height:1.9;font-size:17px}
+h1,h2{font-family:"Reem Kufi","Amiri",serif;letter-spacing:0;word-spacing:.12em}
+.tabs button,.tabs a,.tabs [data-tab]{font-family:"Amiri",serif;font-weight:700;font-size:16px;letter-spacing:0;word-spacing:.1em;white-space:nowrap}
+nav,.tabbar{background:#04140f}
+.pane h2{scroll-margin-top:120px}
+.p h3{direction:ltr;text-align:right;font-family:Georgia,serif}
+.p p,.p small,.p .st,.note{direction:rtl;unicode-bidi:plaintext;text-align:start;font-family:"Amiri",serif;font-size:16px;line-height:1.95;overflow-wrap:anywhere}
+.note{font-size:15px}
+.m span,.k span{font-size:14.5px}
+.flip-desc{font-family:"Amiri",serif;font-size:1rem;line-height:1.8;unicode-bidi:plaintext;text-align:start}
+.flip-title{font-family:"Reem Kufi","Amiri",serif}
+.flip-stage,.flip-cap{font-family:"Amiri",serif;font-size:.95rem;unicode-bidi:plaintext}
+.flip-hint{font-family:"Amiri",serif;font-size:max(3.6cqw,12px)}
+.tb-row b:not([dir=ltr]),.tb-role:not([dir=ltr]),.tb-tag:not([dir=ltr]){unicode-bidi:plaintext;text-align:start}
+.tback,.tback *{text-align:center!important}
+.tback,.tback *{font-family:"Amiri",serif!important}
+.tb-row i{font-style:normal;font-weight:700}
+.tb-name{font-weight:700}
+</style></head><body>
 <nav><div class="w"><div class="logo">☥ ROBY_BOT_FACTORY</div><div class="on">● SYSTEM ONLINE</div></div></nav><div id="tabbar" class="tabbar" hidden><div class="w"><div class="tabs" role="tablist" aria-label="أقسام الموقع"><button type="button" role="tab" data-tab="home">الرئيسية</button><button type="button" role="tab" data-tab="products">مشاريع</button><button type="button" role="tab" data-tab="factory-products">منتجات المصنع</button><button type="button" role="tab" data-tab="journey">رحلتنا وحالة المصنع</button><button type="button" role="tab" data-tab="team">الفريق</button><button type="button" role="tab" data-tab="gallery">معرض الأصناف</button><button type="button" role="tab" data-tab="vault">خزينة القلم</button><button type="button" role="tab" data-tab="numbers">؟ أرقام</button></div></div></div>
 <header class="hero" id="home"><div class="w"><div class="eye">EST. 2003 · EL-MATARIYA · ROBOTIC EDITION</div><h1>مصنع الروبي</h1>
 <p>من ممرض إلى مصنع برمجيات. من أجل الأطباء، ومن أجل رحلة مريض أكثر أمانًا.</p>
