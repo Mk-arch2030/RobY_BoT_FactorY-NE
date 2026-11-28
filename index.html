@@ -82,7 +82,19 @@ nav,.tabbar{background:#04140f}
 .tback,.tback *{font-family:"Amiri",serif!important}
 .tb-row i{font-style:normal;font-weight:700}
 .tb-name{font-weight:700}
-</style></head><body>
+</style><style>
+/* RTL pass (2026-11-28): Arabic and mixed lines start from the right; only designed blocks stay centered or LTR. Explicit CSS direction because the dir-attribute mapping glitched when panes toggle display. */
+html,body{direction:rtl}
+.js-tabs .pane,.js-tabs .gcat{direction:rtl}
+.p p,.p small,.p .st,.note{direction:rtl;unicode-bidi:isolate;text-align:start}
+.flip-desc{direction:rtl;unicode-bidi:isolate;text-align:start}
+.flip-stage,.flip-cap{direction:rtl;unicode-bidi:isolate}
+.tb-row b:not([dir=ltr]),.tb-role:not([dir=ltr]),.tb-tag:not([dir=ltr]){direction:rtl;unicode-bidi:isolate;text-align:start}
+.fs li span{direction:rtl;text-align:right}
+.sealtx h3,.sealtx p,.sealtx small{direction:rtl;text-align:start}
+.gg figcaption{direction:rtl;text-align:start}
+</style>
+</head><body>
 <nav><div class="w"><div class="logo">☥ ROBY_BOT_FACTORY</div><div class="on">● SYSTEM ONLINE</div></div></nav><div id="tabbar" class="tabbar" hidden><div class="w"><div class="tabs" role="tablist" aria-label="أقسام الموقع"><button type="button" role="tab" data-tab="home">الرئيسية</button><button type="button" role="tab" data-tab="products">مشاريع</button><button type="button" role="tab" data-tab="factory-products">منتجات المصنع</button><button type="button" role="tab" data-tab="journey">رحلتنا وحالة المصنع</button><button type="button" role="tab" data-tab="team">الفريق</button><button type="button" role="tab" data-tab="gallery">معرض الأصناف</button><button type="button" role="tab" data-tab="vault">خزينة القلم</button><button type="button" role="tab" data-tab="numbers">؟ أرقام</button></div></div></div>
 <header class="hero" id="home"><div class="w"><div class="eye">EST. 2003 · EL-MATARIYA · ROBOTIC EDITION</div><h1>مصنع الروبي</h1>
 <p>من ممرض إلى مصنع برمجيات. من أجل الأطباء، ومن أجل رحلة مريض أكثر أمانًا.</p>
