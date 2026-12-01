@@ -137,7 +137,12 @@ html[dir=ltr] #numbers{direction:ltr!important}
 @keyframes ecgsweep{0%{transform:translateX(0)}70%{transform:translateX(1300px)}100%{transform:translateX(1300px)}}
 @keyframes ecgbeat{0%,28%{opacity:.9;stroke-width:26px}33%{opacity:1;stroke-width:46px}40%{opacity:.9;stroke-width:24px}46%{opacity:1;stroke-width:36px}56%,100%{opacity:.9;stroke-width:26px}}
 @keyframes ecgdot{0%,58%{opacity:1;transform:scale(1)}63%{opacity:1;transform:scale(2.2)}72%,100%{opacity:1;transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.tagcard .ecg-sw,.tagcard .ecg-g1,.tagcard .ecg-dot{animation:none}.tagcard .ecg-live{display:none}}</style></head><body>
+@media (prefers-reduced-motion:reduce){.tagcard .ecg-sw,.tagcard .ecg-g1,.tagcard .ecg-dot{animation:none}.tagcard .ecg-live{display:none}}</style><style id="live-dot">
+.tabs button[data-tab=factory-products],.tabs button[data-tab=team],.tabs button[data-tab=vault]{display:inline-flex;align-items:center;gap:8px}
+.tabs button[data-tab=factory-products]::before,.tabs button[data-tab=team]::before,.tabs button[data-tab=vault]::before{content:"";flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:#2ee59d;box-shadow:0 0 0 1px #04140f,0 0 6px 1px rgba(46,229,157,.85);animation:livedot .7317s ease-out infinite}
+@keyframes livedot{0%,58%{transform:scale(1);opacity:1}63%{transform:scale(1.8);opacity:1}72%,100%{transform:scale(1);opacity:.9}}
+@media (prefers-reduced-motion:reduce){.tabs button[data-tab=factory-products]::before,.tabs button[data-tab=team]::before,.tabs button[data-tab=vault]::before{animation:none}}
+</style></head><body>
 <nav><div class="w"><div class="logo">☥ ROBY_BOT_FACTORY</div><div class="on">● SYSTEM ONLINE</div></div></nav><div id="tabbar" class="tabbar" hidden><div class="w"><div class="tabs" role="tablist" aria-label="أقسام الموقع"><button type="button" role="tab" data-tab="home">الرئيسية</button><button type="button" role="tab" data-tab="products">مشاريع</button><button type="button" role="tab" data-tab="factory-products">منتجات المصنع</button><button type="button" role="tab" data-tab="journey">رحلتنا وحالة المصنع</button><button type="button" role="tab" data-tab="team">الفريق</button><button type="button" role="tab" data-tab="gallery">معرض الأصناف</button><button type="button" role="tab" data-tab="vault">خزينة القلم</button><button type="button" role="tab" data-tab="numbers">؟ أرقام</button></div></div></div>
 <header class="hero" id="home"><div class="w"><div class="eye">EST. 2003 · EL-MATARIYA · ROBOTIC EDITION</div><div class="tagcard"><h1>منظومة <b translate="no">الروبي</b></h1>
 <svg class="tgl" viewBox="0 0 340 40" aria-hidden="true"><path d="M0 24H120L132 16L144 24H160L168 10L176 34L184 24H340" fill="none" stroke="#e0b44c" stroke-width="2"/></svg>
