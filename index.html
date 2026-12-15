@@ -260,7 +260,7 @@ html[dir=ltr] #numbers{direction:ltr!important}
           </button>
         </article>
 </div><div class="note">كل الشاشات لقطات حقيقية من أجهزة المصنع. «Demo» و«أساس بصري» معناهم إن المنتج لسه مش نهائي، وإطلاق المنتجات للاستخدام العام أو السريري غير مُصرّح به.</div></div></section>
-<section id="watch"><style>
+<section id="watch" class="v-a"><style>
 .vt-en{display:none}
 html[lang^="en"] .vt-en{display:inline;direction:ltr;unicode-bidi:isolate}
 html[lang^="en"] .vt-ar{display:none}
@@ -273,13 +273,37 @@ html[lang^="en"] .vt-ar{display:none}
 #watch .vw-inner{position:relative;width:100%;aspect-ratio:16/10;transform-style:preserve-3d;transition:transform .7s ease}
 #watch .vw-card.is-flipped .vw-inner{transform:rotateY(180deg)}
 #watch .vw-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:16px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-#watch .vw-mark{width:64px;height:64px;display:block;filter:drop-shadow(0 8px 18px rgba(0,0,0,.5))}
-#watch .vw-front{justify-content:center;align-items:center;gap:14px;padding:18px 14px;background:var(--card)}
-#watch .vw-name{position:relative;z-index:2;padding:0;text-align:center;color:var(--gold2);font:700 1.08rem/1.4 "Amiri",serif;text-shadow:0 1px 6px rgba(0,0,0,.95)}
+#watch .vw-mark{position:relative;z-index:2;width:46px;height:46px;display:block;filter:drop-shadow(0 5px 12px rgba(4,20,15,.35))}
+#watch .vw-front{position:relative;isolation:isolate;justify-content:center;align-items:center;gap:18px;padding:20px 16px;background-color:#06231b}
+#watch #vw-clinic .vw-front{--face:url(img/watch/face-clinic.jpg)}
+#watch #vw-dialysis .vw-front{--face:url(img/watch/face-dialysis.jpg)}
+#watch #vw-lims .vw-front{--face:url(img/watch/face-lims.jpg)}
+#watch .vw-front::before{content:"";position:absolute;inset:0;z-index:0;background-image:var(--face);background-size:cover;background-position:center;background-repeat:no-repeat}
+#watch .vw-front::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none}
+#watch .vw-name{position:relative;z-index:2;padding:0;text-align:center;color:#0a2f25;font:700 1.04rem/1.35 "Amiri",serif}
+/* variant A (default): crop onto the motif, art contrast lifted, green vignette so the card melts into the page */
+#watch.v-a .vw-front::before{filter:brightness(.7) contrast(3.6) saturate(1.06)}
+#watch.v-a #vw-clinic .vw-front::before{background-size:180% auto;background-position:49% 51%}
+#watch.v-a #vw-dialysis .vw-front::before{background-size:136% auto;background-position:61% 67%}
+#watch.v-a #vw-lims .vw-front::before{background-size:168% auto;background-position:55% 53%}
+#watch.v-a .vw-front::after{background:radial-gradient(ellipse 58% 30% at 50% 52%,rgba(252,252,249,.66) 0%,rgba(252,252,249,.40) 55%,rgba(252,252,249,0) 100%),radial-gradient(ellipse at 50% 48%,rgba(5,30,22,0) 30%,rgba(5,30,22,.16) 58%,rgba(4,24,17,.52) 84%,rgba(3,18,13,.88) 100%),linear-gradient(rgba(6,42,31,.13),rgba(6,42,31,.13))}
+#watch.v-a .vw-name{color:#08301f;font-size:1.1rem;-webkit-text-stroke:3px rgba(255,255,255,.96);paint-order:stroke fill;text-shadow:0 1px 3px rgba(4,20,15,.22)}
+/* variant B: duotone - gold line art on the site green */
+#watch.v-b .vw-front{background-color:#06251c}
+#watch.v-b .vw-front::before{background-size:165% auto;background-position:50% 42%;filter:grayscale(1) invert(1) contrast(1.18) brightness(1.45) sepia(1) saturate(2.1) hue-rotate(-6deg);mix-blend-mode:screen;opacity:1}
+#watch.v-b .vw-front::after{content:none}
+#watch.v-b .vw-mark{filter:drop-shadow(0 4px 12px rgba(0,0,0,.55)) brightness(1.06) saturate(.75)}
+#watch.v-b .vw-name{color:#f2d47c;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+/* variant C: whole artwork tinted to the site green, faint in the back, gold type */
+#watch.v-c .vw-front{background-color:#07281f}
+#watch.v-c .vw-front::before{background-size:185% auto;background-position:50% 45%;filter:grayscale(1) brightness(.34) contrast(1.5)}
+#watch.v-c .vw-front::after{background:#0d5a45;mix-blend-mode:color;opacity:1}
+#watch.v-c .vw-mark{filter:drop-shadow(0 4px 12px rgba(0,0,0,.5)) saturate(.9)}
+#watch.v-c .vw-name{color:#f2d47c;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 
-#watch .vw-play{position:relative;z-index:3;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(224,180,76,.94);border:2px solid var(--gold2);color:#04140f;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:transform .2s}
+#watch .vw-play{position:relative;z-index:3;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(224,180,76,.94);border:2px solid var(--gold2);color:#04140f;cursor:pointer;box-shadow:0 6px 16px rgba(10,40,32,.30);transition:transform .2s}
 #watch .vw-play:hover{transform:scale(1.06)}
-#watch .vw-play svg{width:26px;height:26px;margin-inline-start:3px}
+#watch .vw-play svg{width:22px;height:22px;margin-inline-start:2px}
 #watch .vw-back{transform:rotateY(180deg);justify-content:center;background:#000;border-top-color:var(--em)}
 #watch .vw-back video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
 #watch video::cue{background:rgba(4,20,15,.84);color:#fff0b8;font-size:92%}
