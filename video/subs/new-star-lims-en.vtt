@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:02.000 --> 00:00:12.000 line:74% position:50% align:center
+This is the lab information system. One screen shows it all: patients, samples, tests, profiles and the audit log.
+
+2
+00:00:12.000 --> 00:00:20.500 line:74% position:50% align:center
+It starts with patient registration: file number, name and national ID, and the system derives age and sex itself.
+
+3
+00:00:20.500 --> 00:00:29.500 line:74% position:50% align:center
+Then the sample: its number, the patient number, the accession number, its type, and collection and receipt times.
+
+4
+00:00:29.500 --> 00:00:37.000 line:74% position:50% align:center
+Then the result goes in: every test has its code and value, and the system links it to the sample straight away.
+
+5
+00:00:37.000 --> 00:00:47.000 line:74% position:50% align:center
+No result goes out on its own. It passes review first, then release, and the value moves from pending review to released.
+
+6
+00:00:47.000 --> 00:00:57.000 line:74% position:50% align:center
+Here is the final report: a seven-test CBC, each with its unit, reference range and assessment: normal, low or high.
+
+7
+00:00:57.000 --> 00:01:04.000 line:74% position:50% align:center
+Every step is recorded in the audit log with its time and result, from patient registration to result release.
+
+8
+00:01:04.000 --> 00:01:13.000 line:74% position:50% align:center
+The catalog holds twenty-six ready tests, each with its unit and reference range, and the range is editable.
+
+9
+00:01:13.000 --> 00:01:23.000 line:74% position:50% align:center
+And ready profiles: complete blood count, kidney function, liver function and lipids. One click requests the whole panel.

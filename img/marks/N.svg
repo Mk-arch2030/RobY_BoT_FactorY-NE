@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Newlife family — New Star LIMS">
+    <!-- Letter mark: N (Newlife family — New Star LIMS). 64x64 tile, rx 20, field #0B3B5C, white letter.
+         Letterform: Unbounded Bold 700 (SIL Open Font License 1.1), outlined to paths.
+         Sh keeps a larger letter inside the tile so it stays readable at 16 px. -->
+    <rect width="64" height="64" rx="20" fill="#0B3B5C"/>
+    <path d="M43.904 41.81333333333333 41.17333333333333 42.368V16.0H49.74933333333333V48.0H38.61333333333334L20.138666666666666 21.674666666666667L22.826666666666668 21.12V48.0H14.250666666666667V16.0H25.685333333333332Z" fill="#ffffff"/>
+</svg>
