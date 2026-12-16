@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mk-arch2030.github.io/RobY_BoT_FactorY-NE/sitemap.xml
