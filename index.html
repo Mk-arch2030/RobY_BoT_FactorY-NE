@@ -315,9 +315,9 @@ html[lang^="en"] #watch.v-a #vw-supermarket .vw-front::before{background-positio
 #watch.v-a .vw-card{transition:transform .5s cubic-bezier(.22,.61,.36,1)}
 #watch.v-a .vw-card .vw-face{transition:border-top-color .4s ease,box-shadow .4s ease}
 #watch.v-a .vw-card:focus-within .vw-face{border-top-color:#f8dfa0;box-shadow:0 12px 28px rgba(3,18,13,.5),0 0 0 1px rgba(246,217,148,.22)}
-#watch.v-a .vw-card:focus-within .vw-play{box-shadow:0 6px 16px rgba(10,40,32,.3),0 0 18px rgba(230,190,90,.55);transform:scale(1.05)}
-@media(hover:hover){#watch.v-a .vw-card:hover{transform:translateY(-2px)}#watch.v-a .vw-card:hover .vw-face{border-top-color:#f8dfa0;box-shadow:0 12px 28px rgba(3,18,13,.5),0 0 0 1px rgba(246,217,148,.22)}#watch.v-a .vw-card:hover .vw-play{box-shadow:0 6px 16px rgba(10,40,32,.3),0 0 18px rgba(230,190,90,.55);transform:scale(1.05)}}
-@media(hover:none){#watch.v-a .vw-play:active{box-shadow:0 6px 16px rgba(10,40,32,.3),0 0 20px rgba(230,190,90,.65);transform:scale(1.06)}}
+#watch.v-a .vw-card:focus-within .vw-play{box-shadow:0 6px 16px rgba(4,20,15,.45),0 0 20px rgba(46,229,157,.5);transform:scale(1.05)}
+@media(hover:hover){#watch.v-a .vw-card:hover{transform:translateY(-2px)}#watch.v-a .vw-card:hover .vw-face{border-top-color:#f8dfa0;box-shadow:0 12px 28px rgba(3,18,13,.5),0 0 0 1px rgba(246,217,148,.22)}#watch.v-a .vw-card:hover .vw-play{box-shadow:0 6px 16px rgba(4,20,15,.45),0 0 20px rgba(46,229,157,.5);transform:scale(1.05)}}
+@media(hover:none){#watch.v-a .vw-play:active{box-shadow:0 6px 16px rgba(4,20,15,.45),0 0 24px rgba(46,229,157,.6);transform:scale(1.06)}}
 /* variant B: duotone - gold line art on the site green */
 #watch.v-b .vw-front{background-color:#06251c}
 #watch.v-b .vw-front::before{background-size:165% auto;background-position:50% 42%;filter:grayscale(1) invert(1) contrast(1.18) brightness(1.45) sepia(1) saturate(2.1) hue-rotate(-6deg);mix-blend-mode:screen;opacity:1}
@@ -331,7 +331,7 @@ html[lang^="en"] #watch.v-a #vw-supermarket .vw-front::before{background-positio
 #watch.v-c .vw-mark{filter:drop-shadow(0 4px 12px rgba(0,0,0,.5)) saturate(.9)}
 #watch.v-c .vw-name{color:#f2d47c;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 
-#watch .vw-play{position:relative;z-index:3;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(224,180,76,.94);border:2px solid var(--gold2);color:#04140f;cursor:pointer;box-shadow:0 6px 16px rgba(10,40,32,.30);transition:transform .35s ease,box-shadow .35s ease}
+#watch .vw-play{position:relative;z-index:3;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#10502f 0%,#08321f 100%);border:1.5px solid rgba(46,229,157,.9);color:#eafff3;cursor:pointer;box-shadow:0 6px 16px rgba(4,20,15,.42),inset 0 0 12px rgba(46,229,157,.2);transition:transform .35s ease,box-shadow .35s ease}.vw-play::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(46,229,157,.6),inset 0 0 14px rgba(46,229,157,.26);animation:trRing 3.8s ease-in-out infinite}.vw-play::after{content:"";position:absolute;top:0;bottom:0;left:0;width:46%;pointer-events:none;background:linear-gradient(100deg,rgba(46,229,157,0),rgba(46,229,157,.45),rgba(46,229,157,0));transform:translateX(-150%);animation:trSheen 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.vw-play::after{display:none}.vw-play::before{animation:none;opacity:1}}
 #watch .vw-play:hover{transform:scale(1.06)}
 #watch .vw-play svg{width:22px;height:22px;margin-inline-start:2px}
 #watch .vw-back{transform:rotateY(180deg);justify-content:center;background:#000;border-top-color:var(--em)}
