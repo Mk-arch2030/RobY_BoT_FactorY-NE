@@ -175,7 +175,7 @@ html[dir=ltr] #numbers{direction:ltr!important}
 
 </style><style id="site-type-polish">
 /* --- readability pass (25 Dec 2026): sizes and rhythm only, no wording, no colour, no images --- */
-#numbers #np{font-size:13.5px;line-height:1.9}
+#numbers #np{font-size:13.5px;line-height:1.9;text-align:start}
 #vault .vault p{font-size:14px;line-height:1.9}
 #vault .vault p[style]{font-size:13.5px}
 </style></head><body>
@@ -492,4 +492,10 @@ size();new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){var 
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
-</script></body></html>
+</script><style>/* polish-2: try-card desktop sizing (after section styles) */
+@media (min-width:621px){
+  #try .tr-card{aspect-ratio:16/9}
+  #try .tr-body{gap:10px;padding:13px 10px}
+  #try .tr-btn{width:90px;min-height:50px;padding:8px 6px;font-size:11.5px;border-radius:10px;gap:2px}
+}
+</style></body></html>
