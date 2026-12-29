@@ -505,4 +505,97 @@ size();new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){var 
   #try .tr-body{gap:10px;padding:13px 10px}
   #try .tr-btn{width:90px;min-height:50px;padding:8px 6px;font-size:11.5px;border-radius:10px;gap:2px}
 }
-</style></body></html>
+</style><style id="card-type-scale">
+/* One step larger on mobile, two on desktop. Text content and structure stay unchanged. */
+@media (max-width:640px){
+  .flip-title{font-size:calc(1.05rem + 1px)}
+  .tback .flip-title{font-size:calc(1.3rem + 1px)}
+  .flip-desc{font-size:calc(1rem + 1px)}
+  .flip-stage,.flip-cap{font-size:calc(.95rem + 1px)}
+  #factory-products .flip-hint,#journey .flip-hint,#gallery-labs .flip-hint,#gallery-clinics .flip-hint,#gallery-pos .flip-hint,#gallery-shipping .flip-hint{font-size:14px}
+  #products .p h3,#factory-products .p h3{font-size:19px}
+  #products .p p,#products .p small,#products .p .st,#factory-products .p p,#factory-products .p small,#factory-products .p .st{font-size:17px}
+  #products .p code,#factory-products .p code{font-size:13px}
+  .gg figcaption{font-size:15px}
+  .gal-flip .gg figcaption{font-size:13.5px}
+  #gallery-labs .flip-back .gg figcaption{font-size:12px}
+  #gallery-labs .gal-rowlab{font-size:12px}
+  #gallery-labs .gal-rowlab .sub{font-size:12.5px}
+  .tb .tb-name{font-size:8.7cqw}
+  .tb .tb-role{font-size:5.5cqw}
+  .tb .tb-row i{font-size:3.9cqw}
+  .tb .tb-row b{font-size:5.3cqw}
+  .tb .tb-tag{font-size:4.1cqw}
+  #t-anas .tb-lineage{font-size:3.9cqw}
+  .tb .flip-hint{font-size:3.5cqw}
+  .tb-f .tb-name{font-size:6.2cqw}
+  .tb-f .tb-role{font-size:3.9cqw}
+  .tb-f .tb-sm{font-size:3.4cqw}
+  .tb-f .tb-row i{font-size:3.2cqw}
+  .tb-f .tb-row b{font-size:4.2cqw}
+  .tb-f .tb-tag{font-size:3.9cqw}
+  #t-manus .tb-f .tb-name{font-size:8.7cqw}
+  #t-manus .tb-f .tb-role{font-size:5.5cqw}
+  #t-manus .tb-f .tb-row i{font-size:3.9cqw}
+  #t-manus .tb-f .tb-row b{font-size:5.3cqw}
+  #t-manus .tb-f .tb-tag{font-size:4.1cqw}
+  #journey .jface h3{font-size:20px}
+  #journey .tl li{font-size:15px}
+  #journey .tl b{font-size:13px}
+  #journey .tlnote{font-size:calc(.82rem + 1px)}
+  #journey .jface .svc-h{font-size:13px}
+  #journey .jback .jframe{font-size:clamp(19px,calc(2.4vw + 1px),26px)}
+  #seal .sealtx h3{font-size:21px}
+  #seal .sealtx p{font-size:16px}
+  #seal .sealtx small{font-size:13px}
+  #seal .dna{font-size:16px}
+  #seal .seal-cap{font-size:15px}
+  #seal .seal-back .flip-hint{font-size:13px}
+}
+@media (min-width:641px){
+  .flip-title{font-size:calc(1.05rem + 2px)}
+  .tback .flip-title{font-size:calc(1.3rem + 2px)}
+  .flip-desc{font-size:calc(1rem + 2px)}
+  .flip-stage,.flip-cap{font-size:calc(.95rem + 2px)}
+  #factory-products .flip-hint,#journey .flip-hint,#gallery-labs .flip-hint,#gallery-clinics .flip-hint,#gallery-pos .flip-hint,#gallery-shipping .flip-hint{font-size:15px}
+  #products .p h3,#factory-products .p h3{font-size:20px}
+  #products .p p,#products .p small,#products .p .st,#factory-products .p p,#factory-products .p small,#factory-products .p .st{font-size:18px}
+  #products .p code,#factory-products .p code{font-size:14px}
+  .gg figcaption{font-size:16px}
+  .gal-flip .gg figcaption{font-size:14.5px}
+  #gallery-labs .flip-back .gg figcaption{font-size:13px}
+  #gallery-labs .gal-rowlab{font-size:13px}
+  #gallery-labs .gal-rowlab .sub{font-size:13.5px}
+  .tb .tb-name{font-size:9cqw}
+  .tb .tb-role{font-size:5.8cqw}
+  .tb .tb-row i{font-size:4.2cqw}
+  .tb .tb-row b{font-size:5.6cqw}
+  .tb .tb-tag{font-size:4.4cqw}
+  #t-anas .tb-lineage{font-size:4.2cqw}
+  .tb .flip-hint{font-size:3.8cqw}
+  .tb-f .tb-name{font-size:6.5cqw}
+  .tb-f .tb-role{font-size:4.2cqw}
+  .tb-f .tb-sm{font-size:3.7cqw}
+  .tb-f .tb-row i{font-size:3.5cqw}
+  .tb-f .tb-row b{font-size:4.5cqw}
+  .tb-f .tb-tag{font-size:4.2cqw}
+  #t-manus .tb-f .tb-name{font-size:9cqw}
+  #t-manus .tb-f .tb-role{font-size:5.8cqw}
+  #t-manus .tb-f .tb-row i{font-size:4.2cqw}
+  #t-manus .tb-f .tb-row b{font-size:5.6cqw}
+  #t-manus .tb-f .tb-tag{font-size:4.4cqw}
+  #journey .jface h3{font-size:21px}
+  #journey .tl li{font-size:16px}
+  #journey .tl b{font-size:14px}
+  #journey .tlnote{font-size:calc(.82rem + 2px)}
+  #journey .jface .svc-h{font-size:14px}
+  #journey .jback .jframe{font-size:clamp(20px,calc(2.4vw + 2px),27px)}
+  #seal .sealtx h3{font-size:22px}
+  #seal .sealtx p{font-size:17px}
+  #seal .sealtx small{font-size:14px}
+  #seal .dna{font-size:17px}
+  #seal .seal-cap{font-size:16px}
+  #seal .seal-back .flip-hint{font-size:14px}
+}
+</style>
+</body></html>
